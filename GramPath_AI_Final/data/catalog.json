@@ -1,0 +1,173 @@
+{
+  "docs": {
+    "marksheet": {
+      "name": "Class 12 marksheet",
+      "days": [
+        0,
+        0
+      ],
+      "detail": "Fetch an issued copy through DigiLocker if available, or ask your school/board for the correct certificate.",
+      "office": "School, board portal or DigiLocker",
+      "link": "https://www.digilocker.gov.in/"
+    },
+    "identity": {
+      "name": "Identity proof",
+      "days": [
+        0,
+        0
+      ],
+      "detail": "Review which identity proof the actual scheme accepts. Never share your OTP or password with an assistant.",
+      "office": "Official issuing authority",
+      "link": "https://www.digilocker.gov.in/"
+    },
+    "income": {
+      "name": "Income certificate",
+      "days": [
+        6,
+        15
+      ],
+      "detail": "Check the applicable state e-District service for the exact process, supporting papers, fees and timeline. The displayed 6–15 days is a fictional estimate for this demo.",
+      "office": "State e-District / authorized CSC",
+      "link": "https://services.india.gov.in/service/detail/uttar-pradesh-e-district-services"
+    },
+    "domicile": {
+      "name": "Residence / domicile certificate",
+      "days": [
+        5,
+        12
+      ],
+      "detail": "Use the official state service guide to check evidence of residence and how to apply. Processing times vary by district and service.",
+      "office": "State e-District / authorized CSC",
+      "link": "https://services.india.gov.in/service/detail/uttar-pradesh-e-district-services"
+    },
+    "bank": {
+      "name": "Bank / DBT readiness",
+      "days": [
+        2,
+        7
+      ],
+      "detail": "Confirm the official scheme payment requirements and check bank mapping/seeding through authorised bank or government channels. No bank details should be entered in this prototype.",
+      "office": "Your bank and official DBT help channels",
+      "link": "https://pfms.nic.in/"
+    },
+    "photo": {
+      "name": "Recent photograph",
+      "days": [
+        0,
+        1
+      ],
+      "detail": "Check the application’s exact photo format, dimensions and size limits. Use a legible, recent photograph where required.",
+      "office": "Application instructions",
+      "link": "https://scholarships.gov.in/"
+    }
+  },
+  "schemes": [
+    {
+      "id": "up-postmatric",
+      "name": "UP Post-Matric Scholarship Practice",
+      "category": "Education",
+      "audience": "Post-matric students",
+      "deadline": 18,
+      "required": [
+        "marksheet",
+        "identity",
+        "income",
+        "domicile",
+        "bank",
+        "photo"
+      ],
+      "about": "Practice the Uttar Pradesh post-matric scholarship application journey. Rules and dates below are demonstration values, not official eligibility criteria.",
+      "symbol": "✦",
+      "source": "https://scholarship.up.gov.in/",
+      "rules": {
+        "state": "UP",
+        "levels": [
+          "ug",
+          "pg",
+          "diploma",
+          "class11_12"
+        ],
+        "max_income": 250000,
+        "min_marks": 0
+      }
+    },
+    {
+      "id": "rural",
+      "name": "Rural Merit Support",
+      "category": "Education",
+      "audience": "Class 12 graduates",
+      "deadline": 12,
+      "required": [
+        "marksheet",
+        "identity",
+        "income",
+        "domicile",
+        "bank"
+      ],
+      "about": "Illustrative scholarship to practise the full document journey.",
+      "symbol": "✦",
+      "source": "https://scholarships.gov.in/",
+      "rules": {
+        "state": "ANY",
+        "levels": [
+          "ug",
+          "diploma"
+        ],
+        "max_income": 200000,
+        "min_marks": 50
+      }
+    },
+    {
+      "id": "skill",
+      "name": "Skill Udaan Training Grant",
+      "category": "Skills",
+      "audience": "Students seeking training",
+      "deadline": 21,
+      "required": [
+        "identity",
+        "marksheet",
+        "bank"
+      ],
+      "about": "Illustrative training support opportunity with a simpler application.",
+      "symbol": "↗",
+      "source": "https://scholarships.gov.in/",
+      "rules": {
+        "state": "ANY",
+        "levels": [
+          "training",
+          "ug",
+          "diploma"
+        ],
+        "max_income": 300000,
+        "min_marks": 40
+      }
+    },
+    {
+      "id": "future",
+      "name": "NextStep Learning Award",
+      "category": "Education",
+      "audience": "First-generation learners",
+      "deadline": 8,
+      "required": [
+        "marksheet",
+        "identity",
+        "income",
+        "domicile",
+        "bank",
+        "photo"
+      ],
+      "about": "Illustrative urgent opportunity used to show deadline risk.",
+      "symbol": "◎",
+      "source": "https://scholarships.gov.in/",
+      "rules": {
+        "state": "ANY",
+        "levels": [
+          "ug",
+          "diploma"
+        ],
+        "max_income": 200000,
+        "min_marks": 40
+      }
+    }
+  ]
+}
